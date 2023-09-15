@@ -33,3 +33,6 @@ Deze ideeën hebben wij uitgewerkt en verschillende schetsen van gemaakt.
 ## Breakdownschets van een klein scherm en groot scherm van de View All page:
 ![breakdown-viewall](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/7d693cff-81b1-4568-986a-f7e09e5ff424)
 ![breakdown-mobile](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/095c36fd-b57d-4c7e-a260-73e7bb1079c0)
+
+## Ons team canvas:
+![Team canvas](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/8ca268ff-0479-46d6-b228-cf191fad4a33)
