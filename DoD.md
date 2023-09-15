@@ -27,7 +27,7 @@ Deze ideeën hebben wij uitgewerkt en verschillende schetsen van gemaakt.
 
 ![image0](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/e20b87fe-c947-461f-a357-25dd8cc8e669)
 
-Breakdownschets Deck of Cards:
+## Breakdownschets Deck of Cards:
 ![image1](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/1d9c2db2-0bcf-4fe3-89b1-bf50232d1f1d)
 
 ## Breakdownschets van een klein scherm en groot scherm van de View All page:
