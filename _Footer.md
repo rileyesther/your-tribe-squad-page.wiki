@@ -1,3 +1,3 @@
-# Welkom bij onze Wikipagina!
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnl.pngtree.com%2Ffreepng%2Foriginal-vector-cartoon-flowers_7143185.html&psig=AOvVaw0eLn9L319ghnT0S3X4QY8P&ust=1695288213293000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCIjhqfDuuIEDFQAAAAAdAAAAABAE)# Welkom bij onze Wikipagina!
 
 Op deze pagina leggen wij uit wat wij gedaan hebben tijdens de opdracht van het maken van een gezamenlijke squadpage. Op deze squadpage worden namelijk alle visitekaartjes van klas 1D in het zonnetje gezet. Groetjes van Anne, Zaineb, Riley en Sascha!
