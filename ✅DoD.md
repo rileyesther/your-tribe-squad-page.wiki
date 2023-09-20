@@ -21,7 +21,7 @@ Deze ideeën hebben wij uitgewerkt en verschillende schetsen van gemaakt.
 ## Onze eerste breakdownschets:
 ![breakdown-schets2](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/da590e0d-886c-46e5-99fc-89d484c77030)
 
-## Toen bleek dat dit idee vrij gecompliceerd was hebben we als team besloten een totaal ander ontwerp te maken met een stapel kaarten.
+Toen bleek dat dit idee vrij gecompliceerd was hebben we als team besloten een totaal ander ontwerp te maken met een stapel kaarten.
 
 ## Ons Deck of Cards ontwerp van de homepage:
 
@@ -34,5 +34,10 @@ Deze ideeën hebben wij uitgewerkt en verschillende schetsen van gemaakt.
 ![breakdown-viewall](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/7d693cff-81b1-4568-986a-f7e09e5ff424)
 ![breakdown-mobile](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/095c36fd-b57d-4c7e-a260-73e7bb1079c0)
 
-## Ons team canvas:
+## Onze team canvas:
 ![Team canvas](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/8ca268ff-0479-46d6-b228-cf191fad4a33)
+
+## Nieuwe breakdownschetsen
+![IMG_6996](https://github.com/rileyesther/your-tribe-squad-page/assets/144007519/430241fa-a1cc-482a-90ea-54e53a2ab8cb)
+![IMG_6997](https://github.com/rileyesther/your-tribe-squad-page/assets/144007519/aa4d8e4e-f314-41ad-b07d-75cd38c0d78c)
+
