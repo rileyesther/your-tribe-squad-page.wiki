@@ -51,7 +51,7 @@ We hebben de taken geprobeerd zo goed mogelijk te verdelen zodat iedereen wat do
 We hebben onze website live gezet in onze github repository zodat elke gebruiker toegang ertoe heeft.
 Om te testen of de website werkt hebben wij de website steeds lokaal geopend en gecheckt of hij op elk device responsive was.
 
-## Onze team canvas:
+## Onze team canvas
 
 Om te zorgen voor een soepele samenwerking hebben wij van te voren ons team canvas ingevuld.
 
