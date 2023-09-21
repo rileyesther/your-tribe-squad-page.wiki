@@ -1,4 +1,4 @@
-# Definitions of Done van onze Squadpage
+# Definitions of Done & Development-Lifecycle van onze Squadpage
 
 ## Analyseren
 
