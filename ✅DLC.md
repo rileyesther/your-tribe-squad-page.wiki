@@ -50,6 +50,9 @@ We hebben de taken geprobeerd zo goed mogelijk te verdelen zodat iedereen wat do
 
 We hebben onze website live gezet in onze github repository zodat elke gebruiker toegang ertoe heeft.
 Om te testen of de website werkt hebben wij de website steeds lokaal geopend en gecheckt of hij op elk device responsive was.
+Ook hebben we feedback gekregen door middel van issues en deze feedback weer toegepast op onze code.
+
+![issues screenshot](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/1d5215ea-1d81-46cd-ae77-b225df89f862)
 
 ## Onze team canvas
 
