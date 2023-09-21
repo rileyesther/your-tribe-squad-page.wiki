@@ -30,7 +30,7 @@ Het idee is dat er een stapel kaarten (visitekaartjes) op tafel ligt waar je op 
 
 ![image0](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/e20b87fe-c947-461f-a357-25dd8cc8e669)
 
-## Bouwen:
+## Bouwen
 
 Na het ontwerpen hebben we voor ons nieuwe ontwerp weer nieuwe breakdownschetsen gemaakt, om vervolgens te gebruiken bij het bouwen van de website.
 We hebben de taken geprobeerd zo goed mogelijk te verdelen zodat iedereen wat doet. De een focust zich op een overzicht, de ander op een navigatiebar, iemand focust zich op styling en iemand focust zich op de kaartjes.
