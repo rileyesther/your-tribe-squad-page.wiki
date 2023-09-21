@@ -1,3 +1,7 @@
+# Welkom bij onze Wikipagina!
+
+Op deze pagina leggen wij uit wat wij gedaan hebben tijdens de opdracht van het maken van een gezamenlijke squadpage. Op deze squadpage worden namelijk alle visitekaartjes van klas 1D in het zonnetje gezet. Groetjes van Anne, Zaineb, Riley en Sascha!
+
 **Inhoud:**
 
 * [👁️ Analyseren](https://github.com/rileyesther/your-tribe-squad-page/wiki/%E2%9C%85DLC#analyseren )
