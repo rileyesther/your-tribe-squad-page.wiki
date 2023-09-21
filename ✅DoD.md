@@ -5,7 +5,7 @@
 We zijn begonnen met het idee om een kaart van Nederland te maken met daarop pins die linken naar iedereens visitekaartje. Als je bijvoorbeeld op Amsterdam zou klikken zou je worden doorgeleid naar een carrousel van visitekaartjes van iedereen die in Amsterdam woont.
 Deze ideeën hebben wij uitgewerkt en verschillende schetsen van gemaakt.
 
-## Ontwerpen:
+## Ontwerpen
 ![image8](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/03ec0a35-0061-47e0-8c19-8b74226c1df8)
 ![image2](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/8dc21e35-f9d5-43c1-a768-63bb111819fb)
 ![image4](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/01ad33b8-7d96-4ab7-94d2-8d2b7dc13fa1)
@@ -42,7 +42,7 @@ We hebben de taken geprobeerd zo goed mogelijk te verdelen zodat iedereen wat do
 ![breakdown-viewall](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/7d693cff-81b1-4568-986a-f7e09e5ff424)
 ![breakdown-mobile](https://github.com/rileyesther/your-tribe-squad-page/assets/144004647/095c36fd-b57d-4c7e-a260-73e7bb1079c0)
 
-**Nieuwe breakdownschetsen**
+**Nieuwe breakdownschetsen:**
 ![IMG_6996](https://github.com/rileyesther/your-tribe-squad-page/assets/144007519/430241fa-a1cc-482a-90ea-54e53a2ab8cb)
 ![IMG_6997](https://github.com/rileyesther/your-tribe-squad-page/assets/144007519/aa4d8e4e-f314-41ad-b07d-75cd38c0d78c)
 
