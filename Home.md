@@ -10,3 +10,4 @@ Op deze pagina leggen wij uit wat wij gedaan hebben tijdens de opdracht van het 
 * [💻 Testen & Integreren](https://github.com/rileyesther/your-tribe-squad-page/wiki/%E2%9C%85DLC#testen--integreren)
 * [👭 Team Canvas](https://github.com/rileyesther/your-tribe-squad-page/wiki/%E2%9C%85DLC#onze-team-canvas)
 * [🔥 Kampvuursessie](https://github.com/rileyesther/your-tribe-squad-page/wiki/%F0%9F%94%A5Kampvuursessie)
+* [📈 Code process](https://github.com/rileyesther/your-tribe-squad-page/wiki/Code-Process)
