@@ -8,6 +8,7 @@ Doelen :
 - Prettige samenwerking
 - Elkaar feedback kunnen geven
 - Dingen durven aan te passen ook al heeft iemand er veel werk in gestopt
+
 Wij vinden dat wij al deze doelen hebben behaald, want zoals uitgelegd ging de samenwerking heel goed zonder irritaties aan elkaar of problemen. Zo ook hebben wij vaak nieuwe iteraties moeten doen vanwege design problemen en dit was tevens allemaal oke.
 
 Wat kon er beter?
